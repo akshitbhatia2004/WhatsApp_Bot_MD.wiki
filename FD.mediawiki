@@ -4,8 +4,8 @@
 const image_1 = 'https://i.imgur.com/Rjnxy4M.jpeg' // Image 1
 const image_2 = 'https://i.imgur.com/poAzsH7.jpeg' // Image 2
 var duration = [200001355,3999600,359996400] // Fake duration. Make it false for actual duration
-var text_1 = '𝑅𝛥𝐺𝛥𝛮𝛩𝑅𝛫'
-var text_2 = 'ꪶ᪾͢٭𝑆𝛩𝑈𝛸𝛥𝛻 ꫂ⁩'
+var text_1 = '彡aͥksͣhͫᎥτ彡'
+var text_2 = 'ꪶ᪾͢٭彡aͥksͣhͫᎥτ彡 ꫂ⁩'
 var text_3 = '𝐴𝑛𝑡ℎ𝑎𝑑𝑎 𝑓𝑒𝑎𝑟 𝑎𝑎𝑦𝑜 𝑛𝑒𝑒?'
 var size = 1000000000 // Audio download size. Give in bytes
 var source_url = "https://www.instagram.com/p/Ce1HQPAvks1/?igshid=YmMyMTA2M2Y=" 
