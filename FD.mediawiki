@@ -8,7 +8,7 @@ var text_1 = '彡aͥksͣhͫᎥτ彡'
 var text_2 = 'ꪶ᪾͢٭彡aͥksͣhͫᎥτ彡 ꫂ⁩'
 var text_3 = '𝐴𝑛𝑡ℎ𝑎𝑑𝑎 𝑓𝑒𝑎𝑟 𝑎𝑎𝑦𝑜 𝑛𝑒𝑒?'
 var size = 1000000000 // Audio download size. Give in bytes
-var source_url = "https://www.instagram.com/p/Ce1HQPAvks1/?igshid=YmMyMTA2M2Y=" 
+var Akshit_url = "https://www.instagram.com/p/Ce1HQPAvks1/?igshid=YmMyMTA2M2Y=" 
 var type = 2 // Use 1 for small link preview, 2 for video preview types.
 var currency = ["INR","USD","EUR","AED"] // Currencys.
 var amount = ['999999','0','222222'] // Amount shown @ top
